@@ -1,27 +1,9 @@
-## 읽기 설정 테스트 가이드
+## Reading layout quick check
 
-이 페이지는 제목, 일반 문단, 표, 코드 블록이 섞인 위키를 읽을 때 사용합니다. 브라우저 창 크기를 그대로 두고 넓게 보기를 껐다가 켜 보세요. 같은 문장이 어느 단어에서 다음 줄로 넘어가는지, 표의 오른쪽 경계가 어디까지 이동하는지 살펴보면 변화를 확인할 수 있습니다.
+Open the page list on the right. Switch **Focus** on, read this sentence once, then switch it off. The list should return, and the sentence should wrap where it did before.
 
-### 페이지 목록과 본문 비교
-
-데스크톱 창에서 집중 모드를 끄면 본문 옆에 위키 페이지 목록이 보입니다. 먼저 목록을 펼쳐 둔 채 첫 문단을 읽고, 이어서 집중 모드를 켜 보세요. 목록이 차지하던 공간이 본문으로 돌아오는지 확인한 뒤 집중 모드를 끄면 처음과 비교할 수 있습니다.
-
-| 넓게 보기 | 집중 모드 | 확인할 위치 |
-| --- | --- | --- |
-| 끔 | 끔 | 첫 문단의 마지막 줄과 오른쪽 페이지 목록 |
-| 켬 | 끔 | 목록을 보면서 읽을 수 있는 본문 너비 |
-| 켬 | 켬 | 표와 문단의 오른쪽 경계 |
-
-### 글자 크기와 설정 유지
-
-본문을 14px로 읽은 뒤 20px로 바꿔 보세요. 제목, 일반 문장, 표의 글자가 서로 겹치지 않는지 확인합니다. 아래는 테스트에 사용할 수 있는 설정 조합입니다.
-
-```json
-{
-  "wide": true,
-  "focus": false,
-  "fontSize": 20
-}
-```
-
-[테스트 이슈 #1](https://github.com/leeyounho/refine-github/issues/1)과 [테스트 PR #2](https://github.com/leeyounho/refine-github/pull/2)를 각각 다른 탭에 열어 두면 같은 글자 크기를 세 화면에서 비교할 수 있습니다.
+| For a closer look | Open |
+| --- | --- |
+| A long page with preview and scroll landmarks | [Wiki layout example](Wiki-layout-example) |
+| Width changes around images and comments | [Issue #1](https://github.com/leeyounho/refine-github/issues/1) |
+| Conversation text beside a code diff | [PR #2](https://github.com/leeyounho/refine-github/pull/2) |

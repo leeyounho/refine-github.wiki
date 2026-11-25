@@ -1,18 +1,47 @@
-# Wiki 읽기 화면 예시
+## Before the first pass
 
-이 페이지에서는 릴리스 점검표로 Wiki 너비와 Focus의 차이를 확인할 수 있습니다. **Page options → Wiki**에서 너비를 바꾸면 아래 표의 줄바꿈 위치가 달라집니다. 팝업에서 **Focus**를 켜면 오른쪽 Wiki 페이지 목록이 접히면서 본문 공간이 늘어납니다.
+Keep this page in one tab and the [short Wiki home](Home) in another. A long page makes it easier to see whether the editor follows the passage you are reading. Start at 100% zoom with **Focus** off. Note which word ends the first line of this paragraph before you change the width.
 
-## 릴리스 점검표
+### A. Read across the release table
 
-| 단계 | 담당 | 확인할 내용 | 완료 기준 |
+| Pass | Reader | What to look for | Where to stop |
 | --- | --- | --- | --- |
-| 변경 검토 | 개발 | 이번 릴리스에서 바뀐 화면과 저장 설정을 검토한다. | 변경 목록에서 각 기능의 확인 방법을 찾을 수 있다. |
-| 호환성 확인 | 테스트 | 기존 설정을 저장한 브라우저와 새로 설치한 브라우저에서 같은 문서를 연다. | 기존 사용자의 선택이 유지되고 새 사용자는 기본 레이아웃을 본다. |
-| 문서 확인 | 문서 | 좁은 창과 넓은 창에서 이 표를 읽고 오른쪽 목록을 이용해 다른 Wiki 문서로 이동한다. | 단계별 담당과 완료 기준을 읽을 수 있고 문서 사이를 이동할 수 있다. |
+| First visit | Writer | Read the instructions with the page list open and the Wiki width set to 960 px. | The final word in this cell is *lantern*. |
+| Wider window | Reviewer | Select Full width and follow the same row across all four columns. | The right border of the table. |
+| Larger type | Editor | Increase the body font from 14 px to 20 px. Watch the longest instruction wrap onto a new line. | The baseline of the final row. |
 
-## 비교해 보기
+### B. Inspect a folded note
 
-1. 넓은 브라우저 창에서 **Focus**를 끄고 **Page options → Wiki**를 **960 px**로 설정합니다. 각 행의 마지막 열에서 문장이 몇 줄에 걸치는지 확인합니다.
-2. 같은 창에서 **Wiki** 슬라이더를 **Full width**로 옮긴 뒤 줄바꿈을 비교합니다. **Focus**를 켜고 페이지 목록이 차지하던 공간도 확인합니다.
-3. 비교를 마치면 **Wiki** 슬라이더를 맨 왼쪽 **Use shared**로 옮겨 공통 너비를 다시 따르게 합니다.
-4. Wiki와 Discussion을 각각 한 탭에 열고 **Wiki**만 960 px로 바꿔 보세요. Discussion은 **Discussions**에서 선택한 너비를 유지합니다.
+<details>
+<summary>Open the field note from the narrow-screen pass</summary>
+
+On a small screen, the page list and the table compete for horizontal space. Close the list with Focus, leave the browser window alone, and read the widest row again. Pay attention to the word *lantern*: it gives you a repeatable place to compare the two layouts.
+
+</details>
+
+### C. Line up the editor and preview
+
+Open **Edit**, enable the side-by-side preview, and set the editor height to 160 px. Scroll the source until the heading for this section reaches the top. The preview should show the same passage. Now scroll the preview back to the release table and find the first row in the source. The folded note and the blank lines occupy different amounts of space in each pane.
+
+> A useful scroll landmark is something you can name. “The release table” is easier to find twice than “about halfway down the page.”
+
+### D. Compare a structured example
+
+```json
+{
+  "width": "wide",
+  "fontSize": 20,
+  "editorHeight": 160,
+  "splitPreview": true
+}
+```
+
+Compare the short lines inside the code block with the paragraph above it. Narrow the window until the paragraph wraps again. Switch from **Write** to **Preview** and back twice. In the draft, add a word after the closing brace of the example and check where it appears in the side pane.
+
+### E. Return to the starting layout
+
+- [ ] Switch Focus off and find the page list.
+- [ ] Set Wiki to **Use shared**, then return to the short home page.
+- [ ] In the edit view, discard the temporary word when the comparison is complete.
+
+If two views disagree, record the heading, the browser width, and the first visible words in each pane. That gives the next reader a place to reproduce the difference.
